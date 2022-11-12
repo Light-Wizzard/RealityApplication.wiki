@@ -69,3 +69,8 @@ This uses the standard Markdown, and adds the following features, by using brack
 * Period in Sentence.: [>.s]
 * Period in Paragraph.: [>.p]
 
+## Status
+
+In work.
+
+### End of Page
