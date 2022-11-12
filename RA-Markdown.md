@@ -63,7 +63,9 @@ _Italic_
 
 ```
 
+This uses the standard Markdown, and adds the following features, by using brackets [>]:
 
-This uses the standard Markdown, and adds the following features:
+* Period in names like .Net: [>.n]
+* Period in Sentence.: [>.s]
+* Period in Paragraph.: [>.p]
 
-* Period in names like .Net: 
