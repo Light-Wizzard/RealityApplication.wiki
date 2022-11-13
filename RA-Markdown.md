@@ -71,6 +71,8 @@ _Italic_
 
 This uses the standard Markdown, and adds the following features, by using brackets [>]:
 
+Periods:
+
 * Period in names like .Net: [>.n]
 * Period in Sentence.: [>.s]
 * Period in Paragraph.: [>.p]
@@ -85,6 +87,16 @@ Fonts:
 Note: Font size is in a global unit that is relative: Small-xxx, Small-xx, Small-x, Small, Medium, Medium-x, Medium-xx, Medium-xxx, Large, Large-x, Large-xx, Large-xxx, h1 - h6
 
 Note: Font Colors are always by Name or Hex code.
+
+Images:
+
+* Path is a URL [>Image ImageID]
+* Size [>Image Size 66x100]
+* Inline [>Image InLine]
+* Float [>Image Float]
+* Relative [>Image Relative]
+
+Note: ImageID is from the recoded you recorded the Resource, with the mode set to Image.
 
 ## Status
 
