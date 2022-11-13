@@ -8,7 +8,7 @@ Current Markdown:
 
 ### h3
 
-[Text](https://github.com/Light-Wizzard/RealityApplication/wiki)
+[Text Linke to Wiki](https://github.com/Light-Wizzard/RealityApplication/wiki)
 
 ![Reality Application Icon](https://github.com/Light-Wizzard/RealityApplication/blob/main/images/repository-open-graph-template-RealityApplication.png)
 
@@ -30,7 +30,7 @@ _Italic_
 
 ***
  
-
+What the code looks like
 
 ```
 # h1
