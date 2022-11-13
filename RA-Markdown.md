@@ -69,6 +69,17 @@ This uses the standard Markdown, and adds the following features, by using brack
 * Period in Sentence.: [>.s]
 * Period in Paragraph.: [>.p]
 
+Fonts:
+
+* Font name: [>Font: Times]
+* Font size: [>Font Size: Small] 
+* Font color: [>Font Color: Black (#000000)]
+* Font color: [>Font Background Color: White (#ffffff)]
+
+Note: Font size is in a global unit that is relative: Small-xxx, Small-xx, Small-x, Small, Medium, Medium-x, Medium-xx, Medium-xxx, Large, Large-x, Large-xx, Large-xxx, h1 - h6
+
+Note: Font Colors are always by Name or Hex code.
+
 ## Status
 
 In work.
