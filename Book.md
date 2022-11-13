@@ -11,9 +11,17 @@ This project will have a few applications written in Qt, MAUI, Unreal Engine, an
 * [Introduction](#Introduction)
 * [Database Schema](#Database-Record-Schema)
 * [Story](#Story)
+* [Screenshots](#Screenshots)
 * [Status](#Status)
 
 ## Introduction
+
+The task of writing a book can overwhelm anyone, and all of the apps of today make that worst, for example, Microsoft Word and Open Office Writer, I use them all the time, nothing wrong with them, but when you create a new project and you get a blank document, and nowhere to go from there, no indexes, nothing, and then you have a screenplay, and documentary to write, so you start off having to maintain all of them, and one change to one, can change everything, well that is what this app is about, eliminating all the need.
+
+What I want to do is write an application that allows me to write one line at a time, that is it, I can view the document in any format I want, but when I am working, what I see is what I want to see, and if I have no screenshots, I will add them below under [Screenshots](#Screenshots).
+
+Most people think of writing like they use Word or Writer, but the controls I need to use, are not What you see is what you get (WYSIWYG), you assign the found with [RA Markdown]().
+
 
 ## Database Record Schema
 
@@ -27,6 +35,12 @@ I like to put this at the top because it will change as I work on the applicatio
 
 ## Story
 
+## Screenshots
+
+No Screenshots at this time, check back.
+
 ## Status
+
+In work.
 
 ### End of Page
