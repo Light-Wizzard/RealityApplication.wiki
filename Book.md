@@ -37,12 +37,19 @@ I like to put this at the top because it will change as I work on the applicatio
 * Output, string [Book, Screenplay, Documentary]
 * Sub, string [Paragraph link]
 * Theme, string [Font, Font Size, Font variant: bold, Italic, Strikethrough...]
+* Title, int, unique [Allows multiple books in one project as sub-books]
+* Book, int, unique [Allows multiple books in one project as books for short stories]
+* Edition, int, unique [Allows multiple editions]
 
 ## Story
 
 The story has to come from somewhere, and this app is going to help you find out where, and it does this by using a [Wizard](https://github.com/Light-Wizzard/RealityApplication/wiki/Wizard), to guide you through a series of screens to answer questions, and to understand this, I will show you a text version of adding a story from scratch.
 
+The story is from [The Stone Crystal Wizard](https://github.com/Light-Wizzard/The-Stone-Crystal-Wizard).
 
+The first time I hit new, I have the option to set the title, and most set in during the first entry, which means a Wizard will come up anytime you have required data entries, and the title is one of them, and you add it once. If you want a new book inside this book, which is called a sub-book, and is how you separate content for a book, screenplay, documentary, and so on, so you separate your data types by Title, and Book is only used if you want to write another book, by default this is book number 1, adding more is for editions normally, or for short stories.
+
+By using the Title and Book ID, we can create multiple books, while using the same project, so we can add sequels or series, 
 
 ## Screenshots
 
