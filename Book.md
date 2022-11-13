@@ -4,7 +4,7 @@ The way Reality Application works are by creating a Book, this book is made up o
 
 The Database is used to build the output, this can be in a book format which can be HTML, PDF, or many other Open Office formats, or MS DocX format, but also in Game Format, where it is used by another application, to create a game based on your book.
 
-This project will have a few applications written in Qt, MAUI, Unreal Engine, and Unity, to show code for creating an environment to write in, such that this application is geared to people who want to create a book, that will need a screenplay, a documentary, and a making of, and maybe a few custom works for trailers and public news briefs. 
+This project will have a few applications written in Qt, MAUI, Unreal Engine, and Unity, to show code for creating an environment to write in, such that this application is geared to people who want to make a book, that will need a screenplay, a documentary, and a making of, and maybe a few custom works for trailers and public news briefs. 
 
 ## Table Of Content
 
@@ -20,8 +20,11 @@ The task of writing a book can overwhelm anyone, and all of the apps of today ma
 
 What I want to do is write an application that allows me to write one line at a time, that is it, I can view the document in any format I want, but when I am working, what I see is what I want to see, and if I have no screenshots, I will add them below under [Screenshots](#Screenshots).
 
-Most people think of writing like they use Word or Writer, but the controls I need to use, are not What you see is what you get (WYSIWYG), you assign the found with [RA Markdown]().
+Most people think of writing like they use Word or Writer, but the controls I need to use, are not What you see is what you get (WYSIWYG), you assign the found with [RA Markdown](https://github.com/Light-Wizzard/RealityApplication/wiki/RA-Markdown).
 
+I create a new line entry by clicking on the button labeled new, it might have a sub-menu depending on the device you are using, but a typical sentence would go like this, I create a sentence, I can pick the theme from a list that lets me set the default for the book, you can change it, but it will only affect the book from that point on, for example, on any entry, you have a list of database names that you store data in for this record, this gives you all the options you can pick. If you pick to change the Paragraph, which you are required to set if it applies, so let me give you an example of creating a book.
+
+The interface screen will be different for every device, and every Framework I use, because Qt looks different than MAUI, and Unreal Engine looks different than Unity, 
 
 ## Database Record Schema
 
@@ -30,8 +33,10 @@ I like to put this at the top because it will change as I work on the applicatio
 * ID, int, unique, auto
 * Sentence, int, unique
 * Sentence, string [Complete Sentence using [RA MarkDown](RA-Markdown)]
+* Paragraph, int [ID for a list of Paragraphs]
 * Output, string [Book, Screenplay, Documentary]
 * Sub, string [Paragraph link]
+* Theme, string [Font, Font Size, Font variant: bold, Italic, Strikethrough...]
 
 ## Story
 
