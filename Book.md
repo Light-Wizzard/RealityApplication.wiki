@@ -40,6 +40,8 @@ I like to put this at the top because it will change as I work on the applicatio
 
 ## Story
 
+The story has to come from somewhere, and this app is going to help you find out where, and it does this by using a Wizard, 
+
 ## Screenshots
 
 No Screenshots at this time, check back.
