@@ -40,7 +40,9 @@ I like to put this at the top because it will change as I work on the applicatio
 
 ## Story
 
-The story has to come from somewhere, and this app is going to help you find out where, and it does this by using a Wizard, 
+The story has to come from somewhere, and this app is going to help you find out where, and it does this by using a [Wizard](https://github.com/Light-Wizzard/RealityApplication/wiki/Wizard), to guide you through a series of screens to answer questions, and to understand this, I will show you a text version of adding a story from scratch.
+
+
 
 ## Screenshots
 
